@@ -1,0 +1,42 @@
+site_name: MyApp – Full Forensic Documentation
+site_url: https://github.com/yourname/myapp
+repo_url: https://github.com/yourname/myapp
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      toggle:
+        icon: material/toggle-switch-off-outline
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      toggle:
+        icon: material/toggle-switch
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.top
+    - content.code.copy
+    - content.action.edit
+plugins:
+  - search
+  - gen-files:
+      scripts:
+        - 00-INIT/gen_docs.py
+  - literate-nav:
+      nav_file: SUMMARY.md
+  - mkdocstrings
+  - mermaid2
+nav:
+  - Home: index.md
+  - "00-INIT": 00-INIT/
+  - "01-PLAN": 01-PLAN/
+  - "02-DESIGN": 02-DESIGN/
+  - "03-CODE": 03-CODE/
+  - "04-TEST": 04-TEST/
+  - "05-DEPLOY": 05-DEPLOY/
+  - "06-OPS": 06-OPS/
